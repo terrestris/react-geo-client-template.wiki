@@ -1,0 +1,4 @@
+- rename `webpack.dev.js` to  `wepack.config.js`
+- Is prettier really needed? Can't this be forced/dealed with eslint?
+- Do we want to have the statemanagment in this template? I'd prefer no.
+- I'd prefer to have no components in this template. No layertree, no drawer, ... just an index.tsx and and App.tsx.
