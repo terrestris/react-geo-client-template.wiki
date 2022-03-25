@@ -1,4 +1,5 @@
 - rename `webpack.dev.js` to `wepack.config.js`
+  - DK: No strong opinion on this, but currently each environment is precisely named and `config` is somewhat unclear. 
 - Is prettier really needed? Can't this be forced/dealed with eslint?
   - DK: No, prettier is different from eslint, see e.g. [here](https://prettier.io/docs/en/comparison.html)
 - Do we want to have the statemanagment in this template? I'd prefer no.
