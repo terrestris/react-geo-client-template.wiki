@@ -1,6 +1,8 @@
-- rename `webpack.dev.js` to  `wepack.config.js`
+- rename `webpack.dev.js` to `wepack.config.js`
 - Is prettier really needed? Can't this be forced/dealed with eslint?
+  - DK: No, prettier is different from eslint, see e.g. [here](https://prettier.io/docs/en/comparison.html)
 - Do we want to have the statemanagment in this template? I'd prefer no.
 - I'd prefer to have no components in this template. No layertree, no drawer, ... just an index.tsx and and App.tsx.
   - App.tsx could include a react-geo MapComponent
 - I'd prefer to have the "real" template as this repo... and the "creator-script" seperately. From a template I'd expect to check it out. run npm i and npm start and have a running client
+  - DK: Agreed, this is exactly what I was thinking of.
