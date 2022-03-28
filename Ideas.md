@@ -2,6 +2,7 @@
   - DK: No strong opinion on this, but currently each environment is precisely named and `config` is somewhat unclear. 
 - Is prettier really needed? Can't this be forced/dealed with eslint?
   - DK: No, prettier is different from eslint, see e.g. [here](https://prettier.io/docs/en/comparison.html)
+  - Removed it anyway in [PR 1](https://github.com/terrestris/react-geo-client-template/pull/1), some format opinions are strongly unwanted, e.g. not configurable line breaks in destructured objects.
 - Do we want to have the statemanagment in this template? I'd prefer no.
 - I'd prefer to have no components in this template. No layertree, no drawer, ... just an index.tsx and and App.tsx.
   - App.tsx could include a react-geo MapComponent
